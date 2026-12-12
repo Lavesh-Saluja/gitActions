@@ -1,7 +1,11 @@
 name: Build WF
 on:
-  push:
-    brnaches:
+  # push:
+  #   brnaches:
+  #     - main
+  
+  pull_request:
+    branches:
       - main
 
 jobs:
