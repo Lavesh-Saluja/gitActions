@@ -85,7 +85,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     needs: [Build, Testing, Security_Scan]
-    if: github.ref == 'main'
+    if: github.ref == 'refs/heads/main'
     steps:
       - name: COde checkout
         uses: actions/checkout@v4
